@@ -13,4 +13,4 @@ var projectSettings = tsc.ProjectHelper.getProjectConfig( "./src/tsconfig.json" 
 
 var minifiedResult = minifier.minify( ["./src/file1.ts", "./src/file2.ts"], projectSettings.compilerOptions );
 
-console.log( "Compilation completed.");
+console.log( "Minification completed.");
